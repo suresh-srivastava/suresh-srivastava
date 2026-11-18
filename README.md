@@ -1,22 +1,12 @@
 👋 Hi, I’m Suresh Kumar Srivastava, Founder [CourseGalaxy.com]( http://coursegalaxy.com/) | Author of popular books [C in Depth]( https://www.amazon.in/C-Depth-Deepali-Srivastava/dp/8183330487/), [Data Structures through C in depth]( https://www.amazon.in/Data-Structures-Through-C-Depth/dp/8176567418/) 350,000+ copies | Hard Core Techie | Loves doing Software Architecture, Design and Coding.
 
 You can access our courses on [CourseGalaxy]( http://coursegalaxy.com/)
-* [Comprehensive Data Structures and Algorithms in C++](https://www.amazon.in/Comprehensive-Data-Structures-Algorithms-fundamentals/dp/9365898579) 
-* [Ultimate Python Programming](https://www.amazon.in/Ultimate-Python-Programming-programs-questions/dp/935551655X) 
-* [Data Structures and Algorithms In Java (DSA Masterclass)](https://coursegalaxy.newzenler.com/courses/data-structures-algorithms-java-masterclass?coupon=GITHUB50) 
-* [Data Structures and Algorithms In C# (DSA Masterclass)](https://coursegalaxy.newzenler.com/courses/data-structures-algorithms-csharp-masterclass?coupon=GITHUB50)
-* [Data Structures and Algorithms In Python (DSA Masterclass)](https://coursegalaxy.newzenler.com/courses/data-structures-algorithms-python-masterclass?coupon=GITHUB50)
-* [Data Structures and Algorithms In C (DSA Masterclass)](https://coursegalaxy.newzenler.com/courses/data-structures-algorithms-c-masterclass?coupon=GITHUB50)
-* [Data Structures and Algorithms In C++ (DSA)](https://coursegalaxy.newzenler.com/courses/data-structures-algorithms-cpp-dsa?coupon=GITHUB50)
-* [Python Programming In Depth](https://coursegalaxy.newzenler.com/courses/python-programming?coupon=GITHUB50)
-* [Exception Handling in Python](https://coursegalaxy.newzenler.com/courses/exception-handling-python?coupon=GITHUB50)
-* [Empower Yourself with Advanced C# Concepts](https://coursegalaxy.newzenler.com/courses/advanced-csharp-programming-concepts?coupon=GITHUB50)
-* [GNU make and Makefile from Scratch](https://leanpub.com/gnu-make-makefile-scratch)
-* [Data Structures and Algorithms (DSA) Roadmap](http://coursegalaxy.com/data-structures-algorithms/dsa-roadmap.html)
-* [Data Structures and Algorithms (DSA) Interview Questions](http://coursegalaxy.com/data-structures-algorithms/dsa-interview-questions.html)
-* [Data Structures and Algorithms (DSA) Topics](http://coursegalaxy.com/data-structures-algorithms/dsa-topics.html)
-* [Want To Become Compiler Expert](http://coursegalaxy.com/compilers/learn-design.html)
-* [Python Topics : Basic, Intermediate, Advanced](http://coursegalaxy.com/python/topics-basic-intermediate-advanced.html)
+* [Data Structures and Algorithms In Java (DSA Masterclass)](https://coursegalaxy.gumroad.com/l/data-structures-algorithms-java-dsa) 
+* [Data Structures and Algorithms In C# (DSA Masterclass)](https://coursegalaxy.gumroad.com/l/data-structures-algorithms-csharp-dsa)
+* [Data Structures and Algorithms In Python (DSA Masterclass)](https://coursegalaxy.gumroad.com/l/data-structures-algorithms-python-dsa)
+* [Data Structures and Algorithms In C (DSA Masterclass)](https://coursegalaxy.gumroad.com/l/data-structures-algorithms-c-dsa)
+* [Data Structures and Algorithms In C++ (DSA)](https://coursegalaxy.gumroad.com/l/data-structures-algorithms-cpp-dsa)
+* [Python Programming In Depth](https://coursegalaxy.gumroad.com/l/python-programming)
 
 <!---
 * [Data Structures and Algorithms In C](http://coursegalaxy.com/course/data-structures-algorithms-c.html) 
