@@ -1,8 +1,9 @@
-👋 Hi, I’m Suresh Kumar Srivastava, Founder [CourseGalaxy.com]( http://coursegalaxy.com/) | Author of popular books [C in Depth]( https://www.amazon.in/C-Depth-Deepali-Srivastava/dp/8183330487/), [Data Structures through C in depth]( https://www.amazon.in/Data-Structures-Through-C-Depth/dp/8176567418/) 350,000+ copies | Hard Core Techie | Loves doing Software Architecture, Design and Coding.
+👋 Hi, I’m Suresh Kumar Srivastava, Founder [DocuAnuvad.com](https://docuanuvad.com/), [CourseGalaxy.com]( https://coursegalaxy.com/) [Sonebhadra Technologies](https://sonebhtech.com/) | Author of popular books [C in Depth]( https://www.amazon.in/C-Depth-Deepali-Srivastava/dp/8183330487/), [Data Structures through C in depth]( https://www.amazon.in/Data-Structures-Through-C-Depth/dp/8176567418/) 350,000+ copies | Hard Core Techie | Loves doing Software Architecture, Design and Coding.
 
+AI application developed by us:
 [DocuAnuvad — AI Book & Document Translator](https://docuanuvad.com/)
 
-You can access our courses on [CourseGalaxy]( http://coursegalaxy.com/)
+You can access our courses on [CourseGalaxy]( https://coursegalaxy.com/)
 * [Data Structures and Algorithms In Java (DSA Masterclass)](https://coursegalaxy.gumroad.com/l/data-structures-algorithms-java-dsa) 
 * [Data Structures and Algorithms In C# (DSA Masterclass)](https://coursegalaxy.gumroad.com/l/data-structures-algorithms-csharp-dsa)
 * [Data Structures and Algorithms In Python (DSA Masterclass)](https://coursegalaxy.gumroad.com/l/data-structures-algorithms-python-dsa)
